@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/HP%20ZBOOK/Desktop/TP1MLOPS/mlruns/789252339795647021/4cdedb59db114114bcdfb5de50c962a8/artifacts
+end_time: 1778346554124
+entry_point_name: ''
+experiment_id: '789252339795647021'
+lifecycle_stage: active
+run_id: 4cdedb59db114114bcdfb5de50c962a8
+run_name: popular-calf-187
+run_uuid: 4cdedb59db114114bcdfb5de50c962a8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778346534675
+status: 3
+tags: []
+user_id: HP ZBOOK
